@@ -1,4 +1,4 @@
-# 🟡 Blinkit Sales Performance Dashboard | Power BI Project  
+# 🏪🟡 Blinkit Sales Performance Dashboard | Power BI Project  
 
 ## 📘 Overview  
 An interactive Power BI dashboard analyzing Blinkit’s sales performance across outlets, item types, and locations. It highlights total sales, customer ratings, and key trends through dynamic visuals, enabling data-driven insights and improved business decision-making.  
